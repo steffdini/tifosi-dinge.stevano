@@ -1,0 +1,20 @@
+# Logs
+*.log
+
+# Excel files
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Zipped project
+*.zip
+
+
